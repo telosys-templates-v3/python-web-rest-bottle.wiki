@@ -10,7 +10,7 @@ To generate the code ....
 To launch the generated application....
 Requirements : 
 * Python 3.x
-* Bottle (must be installed with 'pip' )
+* Bottle 0.12 (must be installed with 'pip' )
 * SQLAlchemy (must be installed with 'pip' )
 
 The SQLite database will be created automatically by SQLAlchemy 
