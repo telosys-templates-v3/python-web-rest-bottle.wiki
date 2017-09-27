@@ -33,10 +33,10 @@ The generated code is organized as follows :
 ### 4. Configure the project with your database
 
 * If you have not already a database : 
-  Run`python create_database.py` to get an SQLite database based on your model. It will be named `database.sqlite`.
+  run`python create_database.py` to get an SQLite database based on your model. It will be named `database.sqlite`.
 
-* If you have your proper database: 
-  Change the `database_file` in commons/config.py with the URL of your database.
+* If you have your proper database : 
+  change the `database_file` in commons/config.py with the URL of your database.
  
   You can also change in the same file the value of `database_url` with the type of your database:  sqlite, postgresql, mysql, oracle, mssql 
 
@@ -44,7 +44,10 @@ The generated code is organized as follows :
   `dialect+driver://username:password@host:port/database`
   See [this](http://docs.sqlalchemy.org/en/latest/core/engines.html) for further information
 
-### 5. Run the unit tests
+### 5. Launch the unit tests
+
+If you want to check your application before used it, you can launch the unit tests
+
 * Initialize your database with values for unit testing
 Run : `python init_database.py`
 
