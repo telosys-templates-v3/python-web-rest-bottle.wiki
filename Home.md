@@ -10,7 +10,9 @@ The generated code is organized as follows :
 To generate the code ....
 
 To launch the generated application....
-Requirements : 
+
+## Requirements : 
+
 * Python 3.x
 * Bottle 0.12 (must be installed with 'pip' )
 * SQLAlchemy 1.2 (must be installed with 'pip' )
