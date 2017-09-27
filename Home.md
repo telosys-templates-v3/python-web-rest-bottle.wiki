@@ -10,8 +10,9 @@ The generated code is organized as follows :
 ## Requirements : 
 
 * Python 3.x
-* Bottle 0.12 (must be installed with 'pip' )
-* SQLAlchemy 1.2 (must be installed with 'pip' )
+* Bottle 0.12 ( must be installed with 'pip' )
+* SQLAlchemy 1.2 ( must be installed with 'pip' )
+* Unittest ( must be installed with 'pip' )
 
 ## Getting started
 
@@ -22,7 +23,7 @@ The generated code is organized as follows :
 * Define the variables REST_URL_ROOT and REST_API_ROOT in telosys-tools.cfg 
 
   for example : `REST_URL_ROOT=http://localhost:3000`
-              `REST_API_ROOT=/api/v1`
+                `REST_API_ROOT=/api/v1`
 
 * Download the bundle containing the templates
 
@@ -36,12 +37,11 @@ The generated code is organized as follows :
 
 * if you have one, change the `database_file` in commons/config.py with the URL of your database.
  
-You can also change in the same file the value of `database_url` with the type of your database : sqlite, postgresql, mysql, oracle, mssql 
+  You can also change in the same file the value of `database_url` with the type of your database : sqlite, postgresql, mysql, oracle, mssql 
 
-Here is the syntax :
-`dialect+driver://username:password@host:port/database`
-
-See [this](http://docs.sqlalchemy.org/en/latest/core/engines.html) for further information
+  Here is the syntax :
+  `dialect+driver://username:password@host:port/database`
+  See [this](http://docs.sqlalchemy.org/en/latest/core/engines.html) for further information
 
 ### 5. Run the unit tests
 * Initialize your database with values for unit testing
