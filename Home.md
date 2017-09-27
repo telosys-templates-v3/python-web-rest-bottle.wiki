@@ -10,10 +10,10 @@ To generate the code ....
 To launch the generated application....
 Requirements : 
 * Python 3.x
-* Bootle (must be installed with 'pip' )
-* SQL Alchemy (must be installed with 'pip' )
+* Bottle (must be installed with 'pip' )
+* SQLAlchemy (must be installed with 'pip' )
 
-The SQLite database will be created automatically by SQL Alchemy 
+The SQLite database will be created automatically by SQLAlchemy 
 
 To launch the backed server use the following command :  
 $ python app.py
