@@ -20,7 +20,8 @@ The generated code is organized as follows :
 ### 2. Generate your code with the current bundle
 
 * Define the variables REST_URL_ROOT and REST_API_ROOT in telosys-tools.cfg 
-for example : `REST_URL_ROOT=http://localhost:3000`
+
+  for example : `REST_URL_ROOT=http://localhost:3000`
               `REST_API_ROOT=/api/v1`
 
 * Download the bundle containing the templates
@@ -33,8 +34,10 @@ for example : `REST_URL_ROOT=http://localhost:3000`
 
 * if you have not already a database, run`python create_database.py` to get an SQLite database based on your model. It will be named `database.sqlite`
 
-* if you have one, change the `database_file` in commons/config.py with the URL of your database. 
+* if you have one, change the `database_file` in commons/config.py with the URL of your database.
+ 
 You can also change in the same file the value of `database_url` with the type of your database : sqlite, postgresql, mysql, oracle, mssql 
+
 Here is the syntax :
 `dialect+driver://username:password@host:port/database`
 
