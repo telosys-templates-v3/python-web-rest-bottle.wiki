@@ -1,5 +1,7 @@
 # REST backend with Python and Bottle 
 
+This template is used by [Telosys](http://telosys.org/) to generate a Python Restful API.
+
 The generated code is organized as follows : 
 * A set of methods defining a "REST resource" for each entity of the model
 * A global set of methods "common_resource.py"
