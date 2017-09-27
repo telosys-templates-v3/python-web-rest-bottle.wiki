@@ -11,7 +11,7 @@ To launch the generated application....
 Requirements : 
 * Python 3.x
 * Bottle 0.12 (must be installed with 'pip' )
-* SQLAlchemy (must be installed with 'pip' )
+* SQLAlchemy 1.2 (must be installed with 'pip' )
 
 The SQLite database will be created automatically by SQLAlchemy 
 
