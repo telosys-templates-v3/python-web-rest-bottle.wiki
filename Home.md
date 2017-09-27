@@ -9,8 +9,7 @@ The generated code is organized as follows :
 
 ## Requirements : 
 
-First, you will need **Python persistence template** to use this API Rest
-
+* **Python persistence template**
 * Python 3.x
 * Bottle 0.12 ( must be installed with 'pip' )
 
